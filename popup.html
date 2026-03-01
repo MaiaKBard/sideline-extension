@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <style>
+      body {
+        width: 220px;
+        margin: 0;
+        padding: 0;
+        background-color: #0a0a0a;
+        font-family: 'Arial Black', Arial, sans-serif;
+      }
+
+      .header {
+        background: linear-gradient(135deg, #1d428a, #c8102e);
+        padding: 14px 16px;
+        text-align: center;
+      }
+
+      h2 {
+        margin: 0;
+        color: white;
+        font-size: 18px;
+        letter-spacing: 4px;
+        text-transform: uppercase;
+      }
+
+      .subtitle {
+        color: rgba(255,255,255,0.7);
+        font-size: 9px;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+        margin-top: 2px;
+      }
+
+      .content {
+        padding: 16px;
+      }
+
+      button {
+        display: block;
+        width: 100%;
+        padding: 12px;
+        background-color: transparent;
+        color: white;
+        border: 1px solid #1d428a;
+        font-size: 11px;
+        font-weight: bold;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+        cursor: pointer;
+        border-radius: 2px;
+        transition: all 0.2s ease;
+      }
+
+      button:hover {
+        background-color: #1d428a;
+        border-color: #1d428a;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="header">
+      <h2>Sideline</h2>
+      <div class="subtitle">Live NBA Scores</div>
+    </div>
+    <div class="content">
+      <button id="btn">Enable Scores</button>
+    </div>
+    <script src="popup.js"></script>
+  </body>
+</html>
